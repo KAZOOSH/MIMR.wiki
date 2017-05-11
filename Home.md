@@ -1,6 +1,6 @@
 Die Wiki für den technischen Teil von MIMR.
 
-# Verbindung Pi -> Ableton
+# Verbindung Pi <-> Ableton
 Wir nehmen das gute alte MIDI und verbinden alles per LAN.
 
 Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integriert, für Linux scheint es eine Implementierung zu geben und für Windows eine Software.
