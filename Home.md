@@ -8,7 +8,7 @@ Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integrie
 ## Windows
 [RTP MIDI von Tobias Erichsen](http://www.tobias-erichsen.de/software.html) 
 
-## Linux
+## Raspberry PI / Raspbian
 [github.com/ravelox/pimidi](https://github.com/ravelox/pimidi)
 
 ## MacOS
