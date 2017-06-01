@@ -11,6 +11,12 @@ Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integrie
 ## Raspberry PI / Raspbian
 [github.com/ravelox/pimidi](https://github.com/ravelox/pimidi)
 
+### Installation
+[Anleitung](https://github.com/ravelox/pimidi/blob/master/raveloxmidi/INSTALL)
+
+Falls der AVAHI client fehlt, folgendes Package installieren
+`sudo apt-get install libavahi-client-dev`
+
 ## MacOS
 im System integriert ;)
 
