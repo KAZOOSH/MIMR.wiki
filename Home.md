@@ -15,10 +15,13 @@ Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integrie
 [Anleitung](https://github.com/ravelox/pimidi/blob/master/raveloxmidi/INSTALL)
 
 Falls der AVAHI client fehlt, folgendes Package installieren
+
 `sudo apt-get install libavahi-client-dev`
 
 ## MacOS
 im System integriert ;)
+
+[Aufbau der Verbindung von Ableton und Netzwerk MIDI](https://help.ableton.com/hc/en-us/articles/209071169-Synchronizing-Live-and-sending-MIDI-messages-over-network)
 
 ## Weitere Informationen
 [https://en.wikipedia.org/wiki/RTP-MIDI](https://en.wikipedia.org/wiki/RTP-MIDI)
