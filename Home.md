@@ -10,6 +10,8 @@ Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integrie
 
 ## Raspberry PI / Raspbian
 [github.com/ravelox/pimidi](https://github.com/ravelox/pimidi)
+- Konfigurationsdatei mit Argument `-c` oder `--config` angeben
+- Konfigurationsschlüssel `service.name` setzt Apple-MIDI-Namen (zum Beispiel `service.name = "RaspberryPi"`)
 
 ### Installation
 [Anleitung](https://github.com/ravelox/pimidi/blob/master/raveloxmidi/INSTALL)
@@ -27,6 +29,3 @@ im System integriert ;)
 [https://en.wikipedia.org/wiki/RTP-MIDI](https://en.wikipedia.org/wiki/RTP-MIDI)
 
 [http://www.cauldronmidi.org/index.php/forum/net-pd/5-rtp-midi-support](http://www.cauldronmidi.org/index.php/forum/net-pd/5-rtp-midi-support)
-
-
-
