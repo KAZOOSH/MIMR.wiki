@@ -29,3 +29,9 @@ im System integriert ;)
 [https://en.wikipedia.org/wiki/RTP-MIDI](https://en.wikipedia.org/wiki/RTP-MIDI)
 
 [http://www.cauldronmidi.org/index.php/forum/net-pd/5-rtp-midi-support](http://www.cauldronmidi.org/index.php/forum/net-pd/5-rtp-midi-support)
+
+## RTP-MIDI-Paketstruktur
+
+- UDP-Paket
+- RTP-Block beginnt bei Byte 42
+- RTP-MIDI-Block (mit relevanten Daten) beginnt bei Byte 55
