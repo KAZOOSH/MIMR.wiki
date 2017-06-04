@@ -9,7 +9,7 @@ Das rtp-MIDI Protokoll erfüllt diesen Zweck. In _MacOS_ ist es bereits integrie
 [RTP MIDI von Tobias Erichsen](http://www.tobias-erichsen.de/software.html) 
 
 ## Raspberry PI / Raspbian
-[github.com/ravelox/pimidi](https://github.com/ravelox/pimidi)
+[https://github.com/KAZOOSH/pimidi](https://github.com/KAZOOSH/pimidi)
 - Konfigurationsdatei mit Argument `-c` oder `--config` angeben
 - Konfigurationsschlüssel `service.name` setzt Apple-MIDI-Namen (zum Beispiel `service.name = "RaspberryPi"`)
 
