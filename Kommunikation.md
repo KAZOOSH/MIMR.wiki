@@ -1,5 +1,13 @@
 ## Ableton MIDI -> Raspberry MIDI
 
+### An-Aus
+Byte 1 | Byte 2 | Byte 3  
+---|------------|--------
+90  | ID instrument  | 0 - Instrument ausschalten
+|| 1 - Instrument ausschalten
+
+### Controller Nachrichten - Steuerung 
+
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
 0  | Kurbel     | 14     | 
