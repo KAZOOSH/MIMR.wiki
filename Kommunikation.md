@@ -8,6 +8,8 @@ Byte 1 | Byte 2 | Byte 3
 
 ### Controller Nachrichten - Steuerung 
 
+```176:Kanal:Wert:Byte4```
+
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
 0  | Kurbel     | 14     | 
