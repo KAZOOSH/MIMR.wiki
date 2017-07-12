@@ -13,10 +13,10 @@ Byte 1 | Byte 2 | Byte 3
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
 0  | Kurbel     | 14     | Moduswahl 0-Automatik 1-Farbwahl 2-Manuell
-   |            | 15     | Hue - Wert 
-   |            | 16     | Saturation - Wert 
-   |            | 17     | Value - Wert (nur Manuell Modus)
-   |            | 18 -23 | frei 
+0  |            | 15     | Hue - Wert 
+0  |            | 16     | Saturation - Wert 
+0  |            | 17     | Value - Wert (nur Manuell Modus)
+0  |            | 18 -23 | frei 
 1  | Kühler     | 24     | 
    |            | 25 -34 | frei 
 2  | Theremin   | 35     | 
