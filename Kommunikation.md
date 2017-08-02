@@ -8,9 +8,9 @@ Nr | Instrument | IP-Adresse
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
 
-Kanal | Note/Controller 
-------|----------------
-2     | CC0     
+Instrument | Eigenschaft         | Werte | Kanal | Note/Controller 
+-----------|---------------------|-------|-------|----------------
+Kurbel     | Drehgeschwindigkeit | 0-127 | 2     | CC0     
 
 ## Ableton MIDI -> Raspberry MIDI
 
