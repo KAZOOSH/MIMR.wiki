@@ -5,6 +5,13 @@ Nr | Instrument | IP-Adresse
 1  | Kühler     | 192.168.1.51     
 2  | Theremin   | 192.168.1.52
 
+## Raspberry MIDI -> Ableton
+Alle Instrumente sind Controller.
+
+Kanal | Note/Controller 
+------|----------------
+2     | CC0     
+
 ## Ableton MIDI -> Raspberry MIDI
 
 ### An-Aus
