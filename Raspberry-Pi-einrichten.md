@@ -1,13 +1,17 @@
 # Autostart einrichten
 
 Dateien in Autostart Ordner kopieren
-`cd /usr/local/bin`
-`sudo mkdir MIMR`
-`sudo cp -R /home/pi/MIMR/* /usr/local/bin/MIMR`
+```
+cd /usr/local/bin
+sudo mkdir MIMR
+sudo cp -R /home/pi/MIMR/* /usr/local/bin/MIMR
+```
 
 `rc.local` editieren
 
-`sudo nano /etc/rc.local`
+```
+sudo nano /etc/rc.local
+```
 
 Vor `exit 0` Software starten lassen
 
