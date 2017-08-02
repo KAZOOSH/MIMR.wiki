@@ -1,3 +1,19 @@
+# ravelox midi kompilieren
+```
+cd MIMR/pimidi/raveloxmidi
+sudo apt-get install automake
+bash autogen.sh
+./configure
+
+```
+
+# Python dependencies installieren
+```
+sudo apt-get install python-pip
+sudo pip install pyserial
+```
+
+
 # Autostart einrichten
 
 Dateien in Autostart Ordner kopieren
