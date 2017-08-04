@@ -25,10 +25,6 @@ passwd
 sudo apt-get update 
 sudo apt-get install git
 ```
-### automake installieren
-```
-sudo apt-get install automake
-```
 
 ### avahi-client installieren
 ```
@@ -42,14 +38,30 @@ sudo apt-get install libavahi-client-dev
 git clone --recursive https://github.com/KAZOOSH/MIMR
 ```
 
+
+
 ### ravelox midi kompilieren
+automake installieren
+```
+sudo apt-get install automake
+```
+ravelox midi kompilieren
 ```
 cd MIMR/pimidi/raveloxmidi
 bash autogen.sh
 ./configure
-
 make
 ```
+config file erstellen
+```
+echo 'service.name = MIMR_[instrument]' > configRavelox
+```
+starten
+```
+./src/raveloxmidi -c configRavelox
+```
+### ravelox midi kompilierte Version benutzen
+https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
 
 ### Python dependencies installieren
 ```
@@ -60,11 +72,20 @@ sudo pip install pyserial
 
 # Autostart einrichten
 
-Dateien in Autostart Ordner kopieren
+ravelox midi in Autostart installieren
+```
+cd /usr/local/bin
+wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
+sudo chmod +x raveloxmidi
+echo 'service.name = MIMR_[instrument]' > ~/configRavelox
+sudo mv ~/config /usr/local/bin
+```
+
+Python Skripte in Autostart Ordner kopieren
 ```
 cd /usr/local/bin
 sudo mkdir MIMR
-sudo cp -R /home/pi/MIMR/* /usr/local/bin/MIMR
+sudo cp -R /home/pi/MIMR/instruments/* /usr/local/bin/MIMR
 ```
 
 `rc.local` editieren
@@ -88,10 +109,24 @@ Vor `exit 0` Software starten lassen
 # bits.
 #
 # By default this script does nothing.
-  
-/usr/local/bin/MIMR/pimidi/raveloxmidi/src/raveloxmidi &    # start raveloxmidi  
-python /usr/local/bin/MIMR/instruments/0_kurbel/Python/kurbel.py    # start Instrument
+
+printf "starting ravelox midi"  
+/usr/local/bin/raveloxmidi -c /usr/local/bin/configRavelox &    # start raveloxmidi  
+
+printf "starting instrument"
+python /usr/local/bin/MIMR/[instrument]/Python/[instrument].py    # start Instrument
   
 exit 0
 
 # feste IP-Adresse vergeben
+
+```
+sudo nano /etc/network/interfaces
+```
+
+```
+iface eth0 inet static
+address 192.168.1.[instrument]
+netmask 255.255.0.0
+broadcast 172.20.1.255
+```
