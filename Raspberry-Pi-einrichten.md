@@ -1,4 +1,7 @@
 # Raspbian installieren
+Raspbian Jessie Lite [runterladen](https://downloads.raspberrypi.org/raspbian_lite_latest)
+
+[MacOS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 
 # System konfigurieren
 Pi an Monitor und Tastatur anschliessen.
@@ -17,17 +20,38 @@ passwd
 
 `Hostname` auswählen und `MIMR_[Instrumentenname]` eingeben
 
+### git installieren
+```
+sudo apt-get update 
+sudo apt-get install git
+```
+### automake installieren
+```
+sudo apt-get install automake
+```
 
-# ravelox midi kompilieren
+### avahi-client installieren
+```
+sudo apt-get install libavahi-client-dev
+```
+
+# MIMR installieren
+
+### git repository klonen
+```
+git clone --recursive https://github.com/KAZOOSH/MIMR
+```
+
+### ravelox midi kompilieren
 ```
 cd MIMR/pimidi/raveloxmidi
-sudo apt-get install automake
 bash autogen.sh
 ./configure
 
+make
 ```
 
-# Python dependencies installieren
+### Python dependencies installieren
 ```
 sudo apt-get install python-pip
 sudo pip install pyserial
@@ -69,3 +93,5 @@ Vor `exit 0` Software starten lassen
 python /usr/local/bin/MIMR/instruments/0_kurbel/Python/kurbel.py    # start Instrument
   
 exit 0
+
+# feste IP-Adresse vergeben
