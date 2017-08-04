@@ -12,13 +12,14 @@ passwd
 ```
 
 ### SSH aktivieren und Hostname ändern
-[link](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
 `sudo raspi-config` eingeben
 
 `Interfacing Options -> SSH -> Yes`
 
 `Hostname` auswählen und `MIMR_[Instrumentenname]` eingeben
+
+[Quelle](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
 ### git installieren
 ```
