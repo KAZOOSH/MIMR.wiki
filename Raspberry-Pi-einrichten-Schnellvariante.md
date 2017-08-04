@@ -85,6 +85,7 @@ printf "starting instrument"
 python /usr/local/bin/MIMR/[instrument]/Python/[instrument].py    # start Instrument
   
 exit 0
+```
 
 # feste IP-Adresse vergeben
 ```
