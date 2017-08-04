@@ -52,14 +52,7 @@ bash autogen.sh
 ./configure
 make
 ```
-config file erstellen
-```
-echo 'service.name = MIMR_[instrument]' > configRavelox
-```
-starten
-```
-./src/raveloxmidi -c configRavelox
-```
+
 ### ravelox midi kompilierte Version benutzen
 https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
 
