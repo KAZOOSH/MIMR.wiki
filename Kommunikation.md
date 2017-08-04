@@ -11,6 +11,12 @@ Alle Instrumente sind Controller.
 Instrument | Eigenschaft         | Werte | Kanal | Note/Controller 
 -----------|---------------------|-------|-------|----------------
 Kurbel     | Drehgeschwindigkeit | 0-127 | 2     | CC0     
+Kühler     | Kontakt 1           | 0/127 | 2     | CC1     
+Kühler     | Kontakt 1           | 0/127 | 2     | CC2   
+Kühler     | Kontakt 1           | 0/127 | 2     | CC3   
+Kühler     | Kontakt 1           | 0/127 | 2     | CC4
+Theremin   | Entfernung          | 0-127 | 2     | CC5      
+
 
 ## Ableton MIDI -> Raspberry MIDI
 
