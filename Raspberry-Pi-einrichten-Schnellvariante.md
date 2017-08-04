@@ -90,6 +90,7 @@ exit 0
 ```
 sudo nano /etc/network/interfaces
 ```
+
 ```
 iface eth0 inet static
 address 192.168.1.[instrument]
