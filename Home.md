@@ -7,9 +7,7 @@ Wir nehmen das gute alte MIDI und verbinden alles per LAN über das rtp-MIDI Pro
 [RTP MIDI von Tobias Erichsen](http://www.tobias-erichsen.de/software.html) 
 
 ## Raspberry PI / Raspbian
-[Kurzanleitung](https://github.com/KAZOOSH/MIMR/wiki/Raspberry-Pi-Kurzanleitung)
-
-[ausführliche Anleitung](https://github.com/KAZOOSH/MIMR/wiki/Raspberry-Pi-einrichten-mit-kompilieren)
+[Anleitung](https://github.com/KAZOOSH/MIMR/wiki/Raspberry-Pi-einrichten)
 
 ## MacOS
 im System integriert ;)
