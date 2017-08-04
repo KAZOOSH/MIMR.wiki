@@ -41,6 +41,7 @@ git clone https://github.com/KAZOOSH/MIMR
 # Autostart einrichten
 
 ravelox midi in Autostart installieren. Diese Variante beschreibt die Benutzung der vorkompilierten Version.
+Zum selbst kompilieren von ravelox [hier](https://github.com/KAZOOSH/pimidi#compile-instructions) schauen.
 ```
 cd /usr/local/bin
 wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
