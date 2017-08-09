@@ -48,7 +48,7 @@ cd /usr/local/bin
 sudo wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
 sudo chmod +x raveloxmidi
 echo 'service.name = MIMR_[instrument]' > ~/configRavelox
-sudo mv ~/config /usr/local/bin
+sudo mv ~/configRavelox /usr/local/bin
 ```
 
 `rc.local` editieren
