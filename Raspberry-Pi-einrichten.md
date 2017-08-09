@@ -51,13 +51,6 @@ echo 'service.name = MIMR_[instrument]' > ~/configRavelox
 sudo mv ~/config /usr/local/bin
 ```
 
-Python Skripte in Autostart Ordner kopieren
-```
-cd /usr/local/bin
-sudo mkdir MIMR
-sudo cp -R /home/pi/MIMR/instruments/* /usr/local/bin/MIMR
-```
-
 `rc.local` editieren
 
 ```
@@ -84,7 +77,7 @@ printf "starting ravelox midi"
 /usr/local/bin/raveloxmidi -c /usr/local/bin/configRavelox &    # start raveloxmidi  
 
 printf "starting instrument"
-python /usr/local/bin/MIMR/[instrument]/Python/[instrument].py    # start Instrument
+python /home/pi/MIMR/instruments/MIMR/[instrument]/Python/[instrument].py    # start Instrument
   
 exit 0
 ```
