@@ -4,6 +4,7 @@ Nr | Instrument | IP-Adresse
 0  | Kurbel     | 192.168.1.50      
 1  | Kühler     | 192.168.1.51     
 2  | Theremin   | 192.168.1.52
+3  | Trichter   | 192.168.1.53
 
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
