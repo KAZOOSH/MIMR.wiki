@@ -45,7 +45,7 @@ ravelox midi in Autostart installieren. Diese Variante beschreibt die Benutzung 
 Zum selbst kompilieren von ravelox [hier](https://github.com/KAZOOSH/pimidi#compile-instructions) schauen.
 ```
 cd /usr/local/bin
-wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
+sudo wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
 sudo chmod +x raveloxmidi
 echo 'service.name = MIMR_[instrument]' > ~/configRavelox
 sudo mv ~/config /usr/local/bin
