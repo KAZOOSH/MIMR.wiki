@@ -44,8 +44,10 @@ Nr | Instrument | Kanal  | Bedeutung
 0  | Kurbel     | 18 -23 | frei 
 1  | Kühler     | 24     | 
 1  | Kühler     | 25 -33 | frei 
-2  | Theremin   | 34     | 
-2  | Theremin   | 35 -43 | frei 
+2  | Theremin   | 34     | Moduswahl 0-Automatik 1-Manuell
+2  | Theremin   | 35     | Hue
+2  | Theremin   | 37     | Brightness (nur Manuell Modus)
+2  | Theremin   | 38 -43 | frei 
 3  | Trichter   | 44     | Moduswahl 0-Automatik 1-Manuell
 3  | Trichter   | 45     | HueMin
 3  | Trichter   | 46     | HueMax
