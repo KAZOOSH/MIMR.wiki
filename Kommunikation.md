@@ -6,6 +6,7 @@ Nr | Instrument | IP-Adresse
 2  | Theremin   | 192.168.1.52
 3  | Trichter   | 192.168.1.53
 4  | Eieiei     | 192.168.1.54
+5  | Bassfahrer | 192.168.1.55
 
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
@@ -44,6 +45,8 @@ Nr | Instrument | Kanal  | Bedeutung
 2  | Theremin   | 34     | 
    |            | 35 -43 | frei 
 3  | Trichter   | 44     | 
-   |            | 45 -54 | frei 
-4  | Eieiei     | 55     | 
-   |            | 56 -65 | frei 
+   |            | 45 -53 | frei 
+4  | Eieiei     | 54     | 
+   |            | 55 -63 | frei 
+5  | Bassfahrer | 64     | 
+   |            | 65 -63 | frei 
