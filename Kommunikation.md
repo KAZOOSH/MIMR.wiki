@@ -11,14 +11,16 @@ Nr | Instrument | IP-Adresse
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
 
-Instrument | Eigenschaft         | Werte | Kanal | Note/Controller 
------------|---------------------|-------|-------|----------------
-Kurbel     | Drehgeschwindigkeit | 0-127 | 2     | CC0     
-Kühler     | Kontakt 1           | 0/127 | 2     | CC1     
-Kühler     | Kontakt 1           | 0/127 | 2     | CC2   
-Kühler     | Kontakt 1           | 0/127 | 2     | CC3   
-Kühler     | Kontakt 1           | 0/127 | 2     | CC4
-Theremin   | Entfernung          | 0-127 | 2     | CC5      
+Nr |Instrument | Eigenschaft         | Werte | Kanal | Note/Controller 
+---|-----------|---------------------|-------|-------|----------------
+0  | Kurbel    | Drehgeschwindigkeit | 0-127 | 1     | CC0     
+1  | Kühler    | Kontakt 1           | 0/127 | 2     | CC0     
+   | Kühler    | Kontakt 2           | 0/127 | 2     | CC1   
+   | Kühler    | Kontakt 3           | 0/127 | 2     | CC2   
+   | Kühler    | Kontakt 4           | 0/127 | 2     | CC3
+   | Kühler    | Kontakt 5           | 0/127 | 2     | CC3
+2  | Theremin  | Entfernung          | 0-5   | 3     | CC0   
+3  | Trichter  | Position            | 0-127 | 4     | CC0    
 
 
 ## Ableton MIDI -> Raspberry MIDI
