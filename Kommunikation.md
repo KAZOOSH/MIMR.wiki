@@ -38,20 +38,20 @@ Byte 1 | Byte 2 | Byte 3
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
 0  | Kurbel     | 14     | Moduswahl 0-Automatik 1-Farbwahl 2-Manuell
-0  |            | 15     | Hue - Wert 
-0  |            | 16     | Saturation - Wert 
-0  |            | 17     | Value - Wert (nur Manuell Modus)
-0  |            | 18 -23 | frei 
+0  | Kurbel     | 15     | Hue - Wert 
+0  | Kurbel     | 16     | Saturation - Wert 
+0  | Kurbel     | 17     | Value - Wert (nur Manuell Modus)
+0  | Kurbel     | 18 -23 | frei 
 1  | Kühler     | 24     | 
-   |            | 25 -33 | frei 
+1  | Kühler     | 25 -33 | frei 
 2  | Theremin   | 34     | 
-   |            | 35 -43 | frei 
+2  | Theremin   | 35 -43 | frei 
 3  | Trichter   | 44     | Moduswahl 0-Automatik 1-Manuell
-   |            | 45     | HueMin
-   |            | 46     | HueMax
-   |            | 47     | Brightness (nur Manuell Modus)
-   |            | 48 -53 | frei 
+3  | Trichter   | 45     | HueMin
+3  | Trichter   | 46     | HueMax
+3  | Trichter   | 47     | Brightness (nur Manuell Modus)
+3  | Trichter   | 48 -53 | frei 
 4  | Eieiei     | 54     | 
-   |            | 55 -63 | frei 
+4  | Eieiei     | 55 -63 | frei 
 5  | Bassfahrer | 64     | 
-   |            | 65 -63 | frei 
+5  | Bassfahrer | 65 -63 | frei 
