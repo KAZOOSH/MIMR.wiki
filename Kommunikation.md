@@ -44,8 +44,11 @@ Nr | Instrument | Kanal  | Bedeutung
    |            | 25 -33 | frei 
 2  | Theremin   | 34     | 
    |            | 35 -43 | frei 
-3  | Trichter   | 44     | 
-   |            | 45 -53 | frei 
+3  | Trichter   | 44     | Moduswahl 0-Automatik 1-Manuell
+   |            | 45     | HueMin
+   |            | 46     | HueMax
+   |            | 47     | Brightness (nur Manuell Modus)
+   |            | 48 -53 | frei 
 4  | Eieiei     | 54     | 
    |            | 55 -63 | frei 
 5  | Bassfahrer | 64     | 
