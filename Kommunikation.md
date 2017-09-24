@@ -20,7 +20,8 @@ Nr |Instrument | Eigenschaft         | Werte | Kanal | Note/Controller
 1  | Kühler    | Kontakt 4           | 0/127 | 2     | CC3
 1  | Kühler    | Kontakt 5           | 0/127 | 2     | CC3
 2  | Theremin  | Entfernung          | 0-5   | 3     | CC0   
-3  | Trichter  | Position            | 0-127 | 4     | CC0    
+3  | Trichter  | Position            | 0-127 | 4     | CC0
+4  | Eieiei    | Membran-Tiefe       | 0-127 | 5     | CC0    
 
 
 ## Ableton MIDI -> Raspberry MIDI
