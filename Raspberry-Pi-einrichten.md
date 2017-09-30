@@ -6,12 +6,12 @@ Raspbian Jessie Lite [runterladen](https://downloads.raspberrypi.org/raspbian_li
 # System konfigurieren
 Pi an Monitor und Tastatur anschliessen.
 
-### Passwort ändern
+## Passwort ändern
 ```
-passwd
+$ passwd
 ```
 
-### SSH aktivieren und Hostname ändern
+## SSH aktivieren und Hostname ändern
 
 `sudo raspi-config` eingeben
 
@@ -21,40 +21,55 @@ passwd
 
 [Quelle](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 
-### git installieren
+## git installieren
 ```
-sudo apt-get update 
-sudo apt-get install git
-```
-
-### avahi-client installieren
-```
-sudo apt-get install libavahi-client-dev
+$ sudo apt-get update 
+$ sudo apt-get install git
 ```
 
-### MIMR installieren
+## avahi-client installieren
 ```
-sudo apt-get install python-pip
-sudo pip install pyserial
-git clone https://github.com/KAZOOSH/MIMR
+$ sudo apt-get install libavahi-client-dev
 ```
 
-# Autostart einrichten
 
-ravelox midi in Autostart installieren. Diese Variante beschreibt die Benutzung der vorkompilierten Version.
-Zum selbst kompilieren von ravelox [hier](https://github.com/KAZOOSH/pimidi#compile-instructions) schauen.
+
+## MIMR und Raveloxmidi installieren
+
+PySerial nachladen und MIMR von GitHub holen:
 ```
-cd /usr/local/bin
-sudo wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
-sudo chmod +x raveloxmidi
-echo 'service.name = MIMR_[instrument]' > ~/configRavelox
-sudo mv ~/configRavelox /usr/local/bin
+$ sudo apt-get install python-pip
+$ sudo pip install pyserial
+$ git clone https://github.com/KAZOOSH/MIMR
 ```
+
+raveloxmidi herunterladen und ausführbar machen. Diese Variante beschreibt die Benutzung der vorkompilierten Version.
+[Hier](https://github.com/KAZOOSH/pimidi#compile-instructions) nachschauen, um selbst zu kompilieren.
+```
+$ sudo wget https://github.com/KAZOOSH/MIMR/releases/download/ravelox/raveloxmidi
+$ sudo chmod +x raveloxmidi
+```
+
+
+## Instrument einrichten
+
+Python-Skript des gewünschten Instruments verlinken:
+```
+$ ln -s MIMR/instruments/[instrument]/Python/[instrument].py instrument.py
+```
+
+Name des Instruments für raveloxmidi konfigurieren:
+```
+$ echo 'service.name = MIMR_[instrument]' > raveloxmidi.config
+```
+
+
+## Autostart einrichten
 
 `rc.local` editieren
 
 ```
-sudo nano /etc/rc.local
+$ sudo nano /etc/rc.local
 ```
 
 Vor `exit 0` Software starten lassen
@@ -73,18 +88,20 @@ Vor `exit 0` Software starten lassen
 #
 # By default this script does nothing.
 
-printf "starting ravelox midi"  
-/usr/local/bin/raveloxmidi -c /usr/local/bin/configRavelox &    # start raveloxmidi  
+/home/pi/raveloxmidi -c /home/pi/raveloxmidi.config
 
-printf "starting instrument"
-python /home/pi/MIMR/instruments/MIMR/[instrument]/Python/[instrument].py    # start Instrument
-  
+sleep 3
+python /home/pi/instrument.py >/dev/null
+
 exit 0
 ```
 
-# feste IP-Adresse vergeben
+
+
+## Feste IP-Adresse vergeben
+
 ```
-sudo nano /etc/network/interfaces
+$ sudo nano /etc/network/interfaces
 ```
 
 ```
