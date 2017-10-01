@@ -52,11 +52,10 @@ Nr | Instrument | Kanal  | Bedeutung
 3  | Theremin   | 36     | Saturation
 3  | Theremin   | 37     | Brightness (nur Manuell Modus)
 3  | Theremin   | 38 -43 | frei 
-4  | Trichter   | 44     | Moduswahl 0-Automatik 1-Manuell
+4  | Trichter   | 44     | Intensität
 4  | Trichter   | 45     | HueMin
 4  | Trichter   | 46     | HueMax
-4  | Trichter   | 47     | Brightness (nur Manuell Modus)
-4  | Trichter   | 48 -53 | frei 
+4  | Trichter   | 47 -53 | frei 
 5  | Eieiei     | 54     | 
 5  | Eieiei     | 55 -63 | frei 
 7  | Bassfahrer | 64     | 
