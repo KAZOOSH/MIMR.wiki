@@ -55,7 +55,7 @@ $ sudo chmod +x raveloxmidi
 
 Python-Skript des gewünschten Instruments verlinken:
 ```
-$ ln -s MIMR/instruments/[instrument]/Python/[instrument].py instrument.py
+$ ln -s MIMR/instruments/[instrument]/python/[instrument].py instrument.py
 ```
 
 Name des Instruments für raveloxmidi konfigurieren:
