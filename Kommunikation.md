@@ -40,10 +40,9 @@ Byte 1 | Byte 2 | Byte 3
 
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
-1  | Kurbel     | 14     | Moduswahl 0-Automatik 1-Farbwahl 2-Manuell
+1  | Kurbel     | 14     | Intensität
 1  | Kurbel     | 15     | Hue - Wert 
 1  | Kurbel     | 16     | Saturation - Wert 
-1  | Kurbel     | 17     | Value - Wert (nur Manuell Modus)
 1  | Kurbel     | 18 -23 | frei 
 2  | Kühler     | 24     | 
 2  | Kühler     | 25 -33 | frei 
