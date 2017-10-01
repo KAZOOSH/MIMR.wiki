@@ -6,7 +6,9 @@ Nr | Instrument | IP-Adresse
 2  | Theremin   | 192.168.1.52
 3  | Trichter   | 192.168.1.53
 4  | Eieiei     | 192.168.1.54
+5  | Golden Box | 192.168.1.55
 5  | Bassfahrer | 192.168.1.55
+5  | Fön        | 192.168.1.55
 
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
