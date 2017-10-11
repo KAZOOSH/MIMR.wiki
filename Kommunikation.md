@@ -44,8 +44,10 @@ Nr | Instrument | Kanal  | Bedeutung
 1  | Kurbel     | 15     | Hue - Wert 
 1  | Kurbel     | 16     | Saturation - Wert 
 1  | Kurbel     | 17 -23 | frei 
-2  | Kühler     | 24     | 
-2  | Kühler     | 25 -33 | frei 
+2  | Kühler     | 24     | Intensität
+2  | Kühler     | 25     | Hue - Wert 
+2  | Kühler     | 26     | Saturation - Wert 
+2  | Kühler     | 27 -33 | frei 
 3  | Theremin   | 34     | Moduswahl 0-Automatik 1-Manuell
 3  | Theremin   | 35     | Hue
 3  | Theremin   | 36     | Saturation
