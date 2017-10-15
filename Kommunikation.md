@@ -59,7 +59,7 @@ Nr | Instrument | Kanal  | Bedeutung
 4  | Trichter   | 47 -53 | frei 
 5  | Eieiei     | 54     | 
 5  | Eieiei     | 55 -63 | frei 
-6  | Golden Box | 64     | 
+6  | Golden Box | 64     | Brightness
 6  | Golden Box | 65 -63 | frei 
 7  | Bassfahrer | 64 -73 | frei 
 8  | Fön        | 74     | Intensität
