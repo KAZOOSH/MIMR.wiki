@@ -57,7 +57,7 @@ Nr | Instrument | Kanal  | Bedeutung
 4  | Trichter   | 45     | HueMin
 4  | Trichter   | 46     | HueMax
 4  | Trichter   | 47 -53 | frei 
-5  | Eieiei     | 54     | 
+5  | Eieiei     | 54     | Intensität
 5  | Eieiei     | 55 -63 | frei 
 6  | Golden Box | 64     | Brightness
 6  | Golden Box | 65 -63 | frei 
