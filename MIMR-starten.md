@@ -26,6 +26,10 @@
 * Einen der letzten Tracks laden
 * Leertaste drücken
 * prüfen ob Mikrofon aktiviert ist
+* Golden Box einstellen, Kanal mit Namen "external" oder so suchen und auf Kanal 65 den Wert
+  * 127 bei Sannies Tracks schicken
+  * 0 bei Jims Tracks schicken
+![goldenbox](http://85.214.219.44/owncloud/index.php/apps/gallery/ajax/image.php?file=049386a9cd04a7d01339b24629c35ccc%2F%2FgoldenBox.jpg)
 
 ## Was machen wenn ein Instrument nicht geht
 
