@@ -55,28 +55,20 @@ Byte 1 | Byte 2 | Byte 3
 
 Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|----------
+0  | alle       | 3      | Intensität/Beat
 1  | Kurbel     | 14     | Intensität
 1  | Kurbel     | 15     | Hue - Wert 
 1  | Kurbel     | 16     | Saturation - Wert 
-1  | Kurbel     | 17 -23 | frei 
 2  | Kühler     | 24     | Intensität
 2  | Kühler     | 25     | Hue - Wert 
 2  | Kühler     | 26     | Saturation - Wert 
-2  | Kühler     | 27 -33 | frei 
-3  | Theremin   | 34     | Moduswahl 0-Automatik 1-Manuell
-3  | Theremin   | 35     | Hue
-3  | Theremin   | 36     | Saturation
-3  | Theremin   | 37     | Brightness (nur Manuell Modus)
-3  | Theremin   | 38 -43 | frei 
+3  | Theremin   | 34     | Intensität
 4  | Trichter   | 44     | Intensität
 4  | Trichter   | 45     | HueMin
 4  | Trichter   | 46     | HueMax
-4  | Trichter   | 47 -53 | frei 
 5  | Eieiei     | 54     | Intensität
-5  | Eieiei     | 55 -63 | frei 
+5  | Eieiei     | 55     | Farbschema (0-4) 
 6  | Golden Box | 64     | Brightness
-6  | Golden Box | 65     | Moduswahl 0 - Modus 1, 127 - Modus 2 
-6  | Golden Box | 66 -63 | frei 
+6  | Golden Box | 65     | Moduswahl: 0 - Modus 1, 127 - Modus 2 
 7  | Bassfahrer | 64 -73 | frei 
 8  | Fön        | 74     | Intensität
-8  | Fön        | 75 -83 | frei
