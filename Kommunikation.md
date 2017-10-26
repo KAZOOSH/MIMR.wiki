@@ -46,7 +46,7 @@ Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller
 ```176:Kanal:Wert:Byte4```
 
 Nr | Instrument | Kanal  | Bedeutung
----|------------|--------|----------
+---|------------|--------|-----------------
 0  | alle       | 3      | Intensität/Beat
 1  | Kurbel     | 14     | Intensität
 1  | Kurbel     | 15     | Hue - Wert 
