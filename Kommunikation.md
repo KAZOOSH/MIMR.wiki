@@ -75,7 +75,8 @@ Nr | Instrument | Kanal  | Bedeutung
 5  | Eieiei     | 54     | Intensität
 5  | Eieiei     | 55 -63 | frei 
 6  | Golden Box | 64     | Brightness
-6  | Golden Box | 65 -63 | frei 
+6  | Golden Box | 65     | Moduswahl 0 - Modus 1, 127 - Modus 2 
+6  | Golden Box | 66 -63 | frei 
 7  | Bassfahrer | 64 -73 | frei 
 8  | Fön        | 74     | Intensität
 8  | Fön        | 75 -83 | frei
