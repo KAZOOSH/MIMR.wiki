@@ -43,14 +43,6 @@ Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller
 
 ## Ableton MIDI -> Raspberry MIDI
 
-### An-Aus
-Byte 1 | Byte 2 | Byte 3  
----|------------|--------
-90  | ID instrument  | 0 - Instrument ausschalten
-90  | ID instrument  | 1 - Instrument anschalten
-
-### Controller Nachrichten - Steuerung 
-
 ```176:Kanal:Wert:Byte4```
 
 Nr | Instrument | Kanal  | Bedeutung
