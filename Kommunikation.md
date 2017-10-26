@@ -32,7 +32,7 @@ Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller
 6  | Golden Box | inaktiv/aktiv       | 0/127 | 6     | CC0
 6  | Golden Box | 12 Stufen (Modus1)  | 0-127 | 6     | CC1
 6  | Golden Box | Stufe 1   (Modus2)  | 0/127 | 6     | CC2
-6  | Golden Box | Stufe x   (Modus2)  | 0/127 | 6     | CC1 + x
+6  | Golden Box | Stufe x   (Modus2)  | 0/127 | 6     | CC(1 + x)
 7  | Bassfahrer | inaktiv/aktiv       | 0/127 | 7     | CC0
 7  | Bassfahrer | Expanderposition    | 0-127 | 7     | CC1
 8  | Fön        | inaktiv/aktiv       | 0/127 | 8     | CC0
