@@ -13,18 +13,33 @@ Nr | Instrument | IP-Adresse
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
 
-Nr |Instrument | Eigenschaft         | Werte | Kanal | Note/Controller 
----|-----------|---------------------|-------|-------|----------------
-1  | Kurbel    | Drehgeschwindigkeit | 0-127 | 1     | CC0     
-2  | Kühler    | Kontakt 1           | 0/127 | 2     | CC0     
-2  | Kühler    | Kontakt 2           | 0/127 | 2     | CC1   
-2  | Kühler    | Kontakt 3           | 0/127 | 2     | CC2   
-2  | Kühler    | Kontakt 4           | 0/127 | 2     | CC3
-2  | Kühler    | Kontakt 5           | 0/127 | 2     | CC3
-3  | Theremin  | Entfernung          | 0-5   | 3     | CC0   
-4  | Trichter  | Position            | 0-127 | 4     | CC0
-5  | Eieiei    | Membran-Tiefe       | 0-127 | 5     | CC0    
-
+Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller 
+---|------------|---------------------|-------|-------|----------------
+1  | Kurbel     | inaktiv/aktiv       | 0/127 | 1     | CC0     
+1  | Kurbel     | Drehgeschwindigkeit | 0-127 | 1     | CC1
+2  | Kühler     | inaktiv/aktiv       | 0/127 | 2     | CC0       
+2  | Kühler     | Kontakt 1           | 0/127 | 2     | CC1     
+2  | Kühler     | Kontakt 2           | 0/127 | 2     | CC2   
+2  | Kühler     | Kontakt 3           | 0/127 | 2     | CC3   
+2  | Kühler     | Kontakt 4           | 0/127 | 2     | CC4
+2  | Kühler     | Kontakt 5           | 0/127 | 2     | CC5
+3  | Theremin   | inaktiv/aktiv       | 0/127 | 3     | CC0
+3  | Theremin   | Entfernung          | 0-127 | 3     | CC1
+4  | Trichter   | inaktiv/aktiv       | 0/127 | 4     | CC0   
+4  | Trichter   | Position            | 0-127 | 4     | CC1
+5  | Eieiei     | inaktiv/aktiv       | 0/127 | 5     | CC0 
+5  | Eieiei     | Membran-Tiefe       | 0-127 | 5     | CC1    
+6  | Golden Box | inaktiv/aktiv       | 0/127 | 6     | CC0
+6  | Golden Box | 12 Stufen (Modus1)  | 0-127 | 6     | CC1
+6  | Golden Box | Stufe 1   (Modus2)  | 0/127 | 6     | CC2
+6  | Golden Box | Stufe x   (Modus2)  | 0/127 | 6     | CC1 + x
+7  | Bassfahrer | inaktiv/aktiv       | 0/127 | 7     | CC0
+7  | Bassfahrer | Expanderposition    | 0-127 | 7     | CC1
+8  | Fön        | inaktiv/aktiv       | 0/127 | 8     | CC0
+8  | Fön        | rote Taste          | 0/127 | 8     | CC1
+8  | Fön        | orange Taste        | 0/127 | 8     | CC2
+8  | Fön        | weiße Taste         | 0/127 | 8     | CC3
+8  | Fön        | Potentiometer       | 0-127 | 8     | CC4
 
 ## Ableton MIDI -> Raspberry MIDI
 
