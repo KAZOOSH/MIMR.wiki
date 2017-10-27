@@ -1,6 +1,6 @@
 ## [PlatformIO installieren](http://docs.platformio.org/en/latest/installation.html)
 
-`sudo "$(curl -fsSL https://raw.githubusercontent.com/platformio/platformio/develop/scripts/get-platformio.py)"`
+`sudo python -c "$(curl -fsSL https://raw.githubusercontent.com/platformio/platformio/develop/scripts/get-platformio.py)"`
 
 ## [Projekt einrichten](http://docs.platformio.org/en/latest/quickstart.html#quickstart)
 
