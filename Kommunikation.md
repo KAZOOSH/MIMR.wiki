@@ -49,8 +49,7 @@ Nr | Instrument | Kanal  | Bedeutung
 ---|------------|--------|-----------------
 0  | alle       | 3      | Intensität/Beat
 1  | Kurbel     | 14     | Intensität
-1  | Kurbel     | 15     | Hue - Wert 
-1  | Kurbel     | 16     | Saturation - Wert 
+1  | Kurbel     | 15     | Farbe
 2  | Kühler     | 24     | Intensität
 2  | Kühler     | 25     | Hue - Wert 
 2  | Kühler     | 26     | Saturation - Wert 
