@@ -97,7 +97,6 @@ exit 0
 ```
 
 
-
 ## Feste IP-Adresse vergeben
 
 ```
@@ -110,4 +109,12 @@ allow-hotplug eth0
 iface eth0 inet static
 address 192.168.1.[instrument]
 netmask 255.255.255.0
+```
+
+## DHCP deinstallieren
+
+Das Vergeben einer festen IP hindert den DHCP-Client nicht daran, sich eine weitere abzuholen. Damit der Pi wirklich nur unter der oben definierten Adresse erreichbar ist, kann der Client `dhcpcd5` samt Konfigurationsdateien entfernt werden. Das nicht benötigte Paket `raspberrypi-net-mods` wird dabei nach Nachfrage auch entfernt.
+
+```
+$ sudo apt-get purge dhcpcd5
 ```
