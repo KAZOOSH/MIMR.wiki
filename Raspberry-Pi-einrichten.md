@@ -2,6 +2,7 @@
 Raspbian Jessie Lite [runterladen](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
 [MacOS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+[Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 
 # System konfigurieren
 Pi an Monitor und Tastatur anschliessen.
