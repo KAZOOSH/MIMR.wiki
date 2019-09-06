@@ -5,7 +5,7 @@
 run this commands **as user pi and without sudo**:  
 $ cd  
 $ wget https://raw.githubusercontent.com/KAZOOSH/MIMR/richard-current/scripts/postinstall  
-$ bash postinstall <instrument name>  
+$ bash postinstall \<instrument name>  
 
 
 
