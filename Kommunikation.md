@@ -9,6 +9,7 @@ Nr | Instrument | IP-Adresse
 6  | Golden Box | 192.168.1.56
 7  | Bassfahrer | 192.168.1.57
 8  | Fön        | 192.168.1.58
+9  | bank       | 192.168.1.59
 
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
