@@ -9,7 +9,7 @@ Nr | Instrument | IP-Adresse
 6  | Golden Box | 192.168.1.56
 7  | Bassfahrer | 192.168.1.57
 8  | Fön        | 192.168.1.58
-9  | bank       | 192.168.1.59
+9  | Bank       | 192.168.1.59
 
 ## Raspberry MIDI -> Ableton
 Alle Instrumente sind Controller.
@@ -41,6 +41,9 @@ Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller
 8  | Fön        | orange Taste        | 0/127 | 8     | CC2
 8  | Fön        | weiße Taste         | 0/127 | 8     | CC3
 8  | Fön        | Potentiometer       | 0-127 | 8     | CC4
+9  | Bank       | Sitzplatz 1         | 0/127 | 9     | CC0     
+9  | Bank       | Sitzplatz 2         | 0/127 | 9     | CC1  
+9  | Bank       | Sitzplatz 3         | 0/127 | 9     | CC2  
 
 ## Ableton MIDI -> Raspberry MIDI
 
@@ -52,8 +55,7 @@ Nr | Instrument | Kanal  | Bedeutung
 1  | Kurbel     | 14     | Intensität
 1  | Kurbel     | 15     | Farbe
 2  | Kühler     | 24     | Intensität
-2  | Kühler     | 25     | Hue - Wert 
-2  | Kühler     | 26     | Saturation - Wert 
+2  | Kühler     | 25     | Farbe
 3  | Theremin   | 34     | Intensität
 4  | Trichter   | 44     | Intensität
 4  | Trichter   | 45     | HueMin
