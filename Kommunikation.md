@@ -44,6 +44,11 @@ Nr |Instrument  | Eigenschaft         | Werte | Kanal | Note/Controller
 9  | Bank       | Sitzplatz 1         | 0/127 | 9     | CC0     
 9  | Bank       | Sitzplatz 2         | 0/127 | 9     | CC1  
 9  | Bank       | Sitzplatz 3         | 0/127 | 9     | CC2  
+10 | Chaos-Objekte | Objekt 1 an/aus  | 0/127 | 10    | CC1  
+10 | Chaos-Objekte | Objekt 2 an/aus  | 0/127 | 10    | CC2 
+10 | Chaos-Objekte | Objekt 3 an/aus  | 0/127 | 10    | CC3 
+10 | Chaos-Objekte | Objekt 4 an/aus  | 0/127 | 10    | CC4 
+10 | Chaos-Objekte | Objekt 5 an/aus  | 0/127 | 10    | CC5 
 
 ## Ableton MIDI -> Raspberry MIDI
 
